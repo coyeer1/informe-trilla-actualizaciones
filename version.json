@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "archivo": "programa-0.2.0.zip",
+  "sha256": "e5127e2ab57ad63f57a7abede0825cb8b3008cd3716a7e482aabb1cfb5f25589",
+  "fecha": "2026-12-14",
+  "notas": [
+    "Primera versión del programa: arma el pita.inf del día y el informe HTML.",
+    "Se actualiza solo por internet, sin tocar los informes."
+  ],
+  "firma": "F5R+SSwB4wZigYbXT1QYM67Fxh2ey/mkH5kXngsL4nZV/J1EK6DuG0llkHSrCA4uGBrHXi9Md2dLGBX01OroDw=="
+}
