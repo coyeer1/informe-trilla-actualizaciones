@@ -1,17 +1,12 @@
 {
-  "version": "0.3.0",
-  "archivo": "programa-0.3.0.zip",
-  "sha256": "b832cfd9ef27a4c3f7c4b9496aa1a380263bcf6802127e55708ce4059c22c4dd",
-  "fecha": "2026-12-14",
+  "version": "0.3.1",
+  "archivo": "programa-0.3.1.zip",
+  "sha256": "8590810002e03754bf64cd737754d5c1014714aafae0692f638ac250b5dcf233",
+  "fecha": "2026-12-15",
   "notas": [
-    "Los CB anulados quedan en Ape como «Anulada», en su lugar.",
-    "La pasilla queda con el decimal que hace que el valor del kilo dé lo que liquidó tesorería.",
-    "Nuevo en el paso 2: ventas y compras de excelso del día (hojas Vta y Cpra).",
-    "El día que propone salta domingos y festivos.",
-    "Si producción ya viene de otro corte, avisa y no deja generar.",
-    "Si un proveedor no tiene hoja, lo dice antes de generar y deja escoger cuál es.",
-    "Si corrige un día viejo, ofrece rehacer los días siguientes.",
-    "Avisa claro si el Excel del día está abierto o si un archivo es de otro día."
+    "Antes de escribir revisa que Pos, Ape y Neg 94 estén como siempre; si se movieron filas, no escribe y dice cuál celda cambió.",
+    "Al cambiar de año, si un archivo trae dos hojas del mismo día, toma la de la fecha correcta.",
+    "En el informe, la etiqueta de revisión sale en rojo o amarillo cuando algo no cuadra."
   ],
-  "firma": "tBRIgqz1Mq/W7a7YFuNVLHJrYkyCJIpHBrx8+zdrv450U1ohiaQ9Ap3ar8Eqk16dJnQOyaXUmUGpEhVJYiRLDw=="
+  "firma": "kAxf0CHrnj3wEX5OiDax0ghst5YNEYVbP7cvIVpniEhNq+peyj8CdaGj5I/m/PsAM1fSIrq6v4foUnGohLuzBw=="
 }
